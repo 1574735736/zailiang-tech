@@ -1,0 +1,139 @@
+/* =========================================================
+   responsive.css — 断点适配（最后引入，覆盖前面的布局）
+   1024 平板横屏 / 880 平板竖屏 / 700 手机
+   ========================================================= */
+
+@media (max-width: 1080px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-sub { max-width: none; }
+  .hero-visual { order: -1; min-height: 480px; }
+  .phone { width: 250px; }
+  .hero-glow { width: 380px; height: 380px; }
+  .fi-1 { left: 12%; }
+  .fi-3 { left: 8%; }
+  .fi-2 { right: 12%; }
+  .fi-4 { right: 16%; }
+
+  .about-grid { grid-template-columns: 1fr; gap: 36px; }
+
+  .flow { grid-template-columns: repeat(2, 1fr); }
+  .flow-step:last-child { grid-column: span 2; }
+
+  .featured-grid { grid-template-columns: repeat(2, 1fr); }
+  .featured-grid .feat-card:last-child { display: none; }
+
+  .plat-grid { grid-template-columns: repeat(2, 1fr); }
+  .games-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-grid { grid-template-columns: 1fr; gap: 34px; }
+
+  .footer-top { grid-template-columns: 1.4fr 1fr 1fr; }
+  .footer-col:last-child { grid-column: span 3; display: flex; flex-wrap: wrap; gap: 6px 26px; }
+  .footer-col:last-child h5 { width: 100%; margin-bottom: 6px; }
+
+  .section { padding: 80px 0; }
+  .modal-body { grid-template-columns: 1fr; }
+  .modal-shot { border-right: none; border-bottom: 1px solid var(--line); }
+  .modal-shot img { max-height: 40vh; }
+}
+
+@media (max-width: 880px) {
+  .nav-links,
+  .nav-cta { display: none; }
+  .menu-toggle { display: block; }
+
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stat-item:nth-child(2) { border-right: none; }
+  .stat-item:nth-child(1),
+  .stat-item:nth-child(2) { border-bottom: 1px solid var(--line); }
+
+  .history-summary { grid-template-columns: 1fr; }
+
+  .tl-item {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 16px 0 16px 28px;
+  }
+  .tl-item::before { left: 5px; top: 0; bottom: 0; }
+  .tl-item:first-child::before { top: 30px; }
+  .tl-item:last-child::before { bottom: calc(100% - 30px); }
+  .tl-dot { left: 5px; top: 32px; }
+  .tl-year { padding-top: 0; padding-right: 0; text-align: left; font-size: 22px; }
+  .tl-year small { display: inline-block; margin-left: 8px; }
+  .tl-body { padding: 12px 0 0; }
+
+  .info-cards { grid-template-columns: 1fr; }
+  .map-head { align-items: flex-start; }
+  #amap { height: 320px; }
+}
+
+@media (max-width: 700px) {
+  .wrap { padding: 0 20px; }
+
+  .hero { padding: 44px 0 36px; }
+  .hero h1 { font-size: 34px; }
+  .hero-sub { font-size: 15.5px; }
+  .hero-visual { min-height: 430px; }
+  .phone { width: 216px; }
+  .phone-tag { font-size: 11.5px; padding: 8px 14px; }
+  .float-icon { display: none; }
+  .strip-item { width: 52px; height: 52px; border-radius: 14px; }
+
+  .section { padding: 62px 0; }
+  .section-head { margin-bottom: 34px; }
+
+  .flow { grid-template-columns: 1fr; }
+  .flow-step:last-child { grid-column: auto; }
+
+  .featured-grid { grid-template-columns: 1fr; }
+  .featured-grid .feat-card:last-child { display: flex; }
+  .plat-grid { grid-template-columns: 1fr; }
+  .games-grid { grid-template-columns: 1fr; }
+
+  .cta-band { padding: 32px 24px; }
+  .cta-actions { width: 100%; }
+  .cta-actions .btn { flex: 1; }
+
+  .form-row { grid-template-columns: 1fr; }
+  .form-card { padding: 26px 22px; }
+  .contact-item { padding: 18px 18px; }
+  .contact-item p.tel { font-size: 19px; }
+
+  .site-footer { margin-top: 72px; padding-top: 48px; }
+  .footer-top { grid-template-columns: 1fr; gap: 26px; }
+  .footer-col:last-child { grid-column: auto; }
+  .footer-col:last-child h5 { width: auto; }
+
+  .games-cta { padding: 26px 22px; }
+  .filter-btn { padding: 8px 14px; font-size: 13px; }
+
+  .stat-item { padding: 22px 18px; }
+  .stat-num { font-size: 30px; }
+
+  .page-head { padding: 54px 0 38px; }
+  .page-head h1 { font-size: 32px; }
+
+  .wx-widget { right: 14px; bottom: 16px; }
+  .wx-panel { width: 236px; }
+  .wx-panel img { width: 182px; height: 182px; }
+  .wx-btn { padding: 13px; border-radius: 50%; }
+  .wx-btn span { display: none; }
+  .contact-item--wx {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 8px 14px;
+    align-items: center;
+  }
+  .contact-item--wx .contact-qr {
+    grid-column: 2;
+    width: 140px;
+    height: 140px;
+    margin: 6px 0 0;
+    justify-self: start;
+  }
+
+  .modal { padding: 12px; }
+  .modal-card { max-height: calc(100vh - 24px); }
+  .modal-info { padding: 24px 22px 26px; }
+  .modal-specs { grid-template-columns: 1fr; }
+  .modal-info h3 { font-size: 21px; }
+}

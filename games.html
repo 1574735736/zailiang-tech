@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>游戏产品 · 在亮科技｜18 款代表作（累计 150+ 款）</title>
+  <meta name="description" content="在亮科技 18 款代表作：休闲益智、动作闯关、消除合成、模拟经营，来自累计 150+ 款已上线产品，主阵地微信、抖音，覆盖七大平台。" />
+  <meta name="theme-color" content="#070912" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="游戏产品 · 在亮科技" />
+  <meta property="og:description" content="18 款代表作，来自累计 150+ 款已上线小游戏。" />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <noscript>
+    <style>.reveal { opacity: 1; transform: none; }</style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap">
+      <div class="nav-bar">
+        <a class="logo" href="index.html" aria-label="在亮科技首页">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="8" height="8" rx="2.2" fill="#fff" opacity=".95" />
+              <rect x="13" y="3" width="8" height="8" rx="2.2" fill="#fff" opacity=".5" />
+              <rect x="3" y="13" width="8" height="8" rx="2.2" fill="#fff" opacity=".5" />
+              <rect x="13" y="13" width="8" height="8" rx="4" fill="#3ff0c9" />
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-cn">在亮科技</span>
+            <span class="logo-en">ZLKJ TECH</span>
+          </span>
+        </a>
+
+        <nav aria-label="主导航">
+          <ul class="nav-links">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="games.html" class="is-active">游戏产品</a></li>
+            <li><a href="history.html">发展历程</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </nav>
+
+        <a class="nav-cta" href="contact.html">
+          <span>商务合作</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">首页</a>
+      <a href="games.html" class="is-active">游戏产品</a>
+      <a href="history.html">发展历程</a>
+      <a href="contact.html">联系我们</a>
+      <a href="contact.html" class="mobile-cta">商务合作 · 186-9731-0371</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumb"><a href="index.html">首页</a><span>/</span><span>游戏产品</span></div>
+        <span class="eyebrow">Our games</span>
+        <h1>18 款代表作</h1>
+        <p>我们累计做了 150+ 款小游戏，这里挑了 18 款最能打的。点开任意一款可以看玩法、平台和截图。</p>
+        <div class="about-points" style="margin-top:26px">
+          <span class="chip"><i style="color:#3ff0c9"></i>18 款代表作</span>
+          <span class="chip"><i style="color:#7c5cff"></i>累计上线 150+ 款</span>
+          <span class="chip"><i style="color:#ff5fa2"></i>微信 · 抖音为主</span>
+          <span class="chip"><i style="color:#ffb347"></i>服务 2000+ 合作客户</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-bar" id="filterBar" role="group" aria-label="按品类筛选产品">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">全部 <b>18</b></button>
+          <button type="button" class="filter-btn" data-filter="puzzle" aria-pressed="false">休闲益智 <b>9</b></button>
+          <button type="button" class="filter-btn" data-filter="action" aria-pressed="false">动作闯关 <b>5</b></button>
+          <button type="button" class="filter-btn" data-filter="match" aria-pressed="false">消除合成 <b>3</b></button>
+          <button type="button" class="filter-btn" data-filter="sim" aria-pressed="false">模拟经营 <b>1</b></button>
+        </div>
+        <p class="games-count" id="gamesCount">当前显示 <strong>18</strong> 款产品</p>
+
+        <div class="games-grid" id="gamesGrid">
+                    <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="球球弹珠" data-icon="assets/games/marbleball-icon.webp" data-shot="assets/games/marbleball.webp"
+            data-platform="抖音 · 微信" data-tags="弹珠滚落|限时收集" data-desc="让彩色弹珠穿过乐高积木墙一路滚落，掉进底部的收集框码放整齐，限时收满 37 颗。"
+            tabindex="0" role="button" aria-label="查看《球球弹珠》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/marbleball.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/marbleball.webp" alt="《球球弹珠》游戏截图" loading="lazy" style="object-position:50% 35%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/marbleball-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>球球弹珠</h3>
+              <p class="game-desc">让彩色弹珠穿过乐高积木墙一路滚落，掉进底部的收集框码放整齐，限时收满 37 颗。</p>
+              <div class="game-tags"><span>弹珠滚落</span><span>限时收集</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 微信</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="sim" data-cat-name="模拟经营"
+            data-name="挞斯汀" data-icon="assets/games/tasting-icon.webp" data-shot="assets/games/tasting.webp"
+            data-platform="抖音 · 快手" data-tags="汉堡制作|限时出餐" data-desc="照着旁边的订单卡，从下方食材栏挑出面包、芝士和生菜，一层层叠好汉堡，限时出餐。"
+            tabindex="0" role="button" aria-label="查看《挞斯汀》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/tasting.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/tasting.webp" alt="《挞斯汀》游戏截图" loading="lazy" style="object-position:50% 55%" />
+              <span class="game-cat">模拟经营</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/tasting-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>挞斯汀</h3>
+              <p class="game-desc">照着旁边的订单卡，从下方食材栏挑出面包、芝士和生菜，一层层叠好汉堡，限时出餐。</p>
+              <div class="game-tags"><span>汉堡制作</span><span>限时出餐</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 快手</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="闯迷宫" data-icon="assets/games/maze-icon.webp" data-shot="assets/games/maze.webp"
+            data-platform="微信 · 支付宝" data-tags="迷宫寻路|收集圆点" data-desc="拖动粉色小球在白色巷道里滚动，收齐沿途的黄色圆点，绕开死路摸到迷宫出口。"
+            tabindex="0" role="button" aria-label="查看《闯迷宫》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/maze.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/maze.webp" alt="《闯迷宫》游戏截图" loading="lazy" style="object-position:50% 38%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/maze-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>闯迷宫</h3>
+              <p class="game-desc">拖动粉色小球在白色巷道里滚动，收齐沿途的黄色圆点，绕开死路摸到迷宫出口。</p>
+              <div class="game-tags"><span>迷宫寻路</span><span>收集圆点</span></div>
+              <div class="game-meta"><span class="plat">微信 · 支付宝</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="match" data-cat-name="消除合成"
+            data-name="消消改造家" data-icon="assets/games/matchhome-icon.webp" data-shot="assets/games/matchhome.webp"
+            data-platform="微信 · 抖音" data-tags="三消换位|房屋改造" data-desc="交换相邻的甜甜圈和爱心，三个同色连成一线就消掉，攒够步数把老房子翻新一遍。"
+            tabindex="0" role="button" aria-label="查看《消消改造家》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/matchhome.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/matchhome.webp" alt="《消消改造家》游戏截图" loading="lazy" style="object-position:50% 50%" />
+              <span class="game-cat">消除合成</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/matchhome-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>消消改造家</h3>
+              <p class="game-desc">交换相邻的甜甜圈和爱心，三个同色连成一线就消掉，攒够步数把老房子翻新一遍。</p>
+              <div class="game-tags"><span>三消换位</span><span>房屋改造</span></div>
+              <div class="game-meta"><span class="plat">微信 · 抖音</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="action" data-cat-name="动作闯关"
+            data-name="龙影格斗" data-icon="assets/games/dragonfight-icon.webp" data-shot="assets/games/dragonfight.webp"
+            data-platform="抖音 · TapTap" data-tags="横版格斗|连击爽快" data-desc="左手控制左右走位，右手连按技能，操控蓝发忍者一路连打黑衣刀客，把连击数攒高。"
+            tabindex="0" role="button" aria-label="查看《龙影格斗》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/dragonfight.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/dragonfight.webp" alt="《龙影格斗》游戏截图" loading="lazy" style="object-position:50% 45%" />
+              <span class="game-cat">动作闯关</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/dragonfight-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>龙影格斗</h3>
+              <p class="game-desc">左手控制左右走位，右手连按技能，操控蓝发忍者一路连打黑衣刀客，把连击数攒高。</p>
+              <div class="game-tags"><span>横版格斗</span><span>连击爽快</span></div>
+              <div class="game-meta"><span class="plat">抖音 · TapTap</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="一笔联络" data-icon="assets/games/oneline-icon.webp" data-shot="assets/games/oneline.webp"
+            data-platform="微信 · 抖音" data-tags="一笔画|星座连线" data-desc="单指按住起点拖动画线，一笔连通星图上的所有节点，路线不能重复，越往后越烧脑。"
+            tabindex="0" role="button" aria-label="查看《一笔联络》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/oneline.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/oneline.webp" alt="《一笔联络》游戏截图" loading="lazy" style="object-position:50% 35%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/oneline-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>一笔联络</h3>
+              <p class="game-desc">单指按住起点拖动画线，一笔连通星图上的所有节点，路线不能重复，越往后越烧脑。</p>
+              <div class="game-tags"><span>一笔画</span><span>星座连线</span></div>
+              <div class="game-meta"><span class="plat">微信 · 抖音</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="海底大营救" data-icon="assets/games/seabrescue-icon.webp" data-shot="assets/games/seabrescue.webp"
+            data-platform="抖音 · 快手" data-tags="水管解谜|引流救鱼" data-desc="转动水管上的黄色阀门，改变水流方向，把水一路引到被困的小鱼身边，救它回水面。"
+            tabindex="0" role="button" aria-label="查看《海底大营救》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/seabrescue.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/seabrescue.webp" alt="《海底大营救》游戏截图" loading="lazy" style="object-position:55% 40%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/seabrescue-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>海底大营救</h3>
+              <p class="game-desc">转动水管上的黄色阀门，改变水流方向，把水一路引到被困的小鱼身边，救它回水面。</p>
+              <div class="game-tags"><span>水管解谜</span><span>引流救鱼</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 快手</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="action" data-cat-name="动作闯关"
+            data-name="30秒香肠极限" data-icon="assets/games/sausage30-icon.webp" data-shot="assets/games/sausage30.webp"
+            data-platform="抖音 · 微信" data-tags="限时生存|3D 闯关" data-desc="在 30 秒倒计时的 3D 怪屋里操控香肠小人，躲开柜台上虎视眈眈的粉色大怪物，撑住就赢。"
+            tabindex="0" role="button" aria-label="查看《30秒香肠极限》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/sausage30.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/sausage30.webp" alt="《30秒香肠极限》游戏截图" loading="lazy" style="object-position:50% 50%" />
+              <span class="game-cat">动作闯关</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/sausage30-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>30秒香肠极限</h3>
+              <p class="game-desc">在 30 秒倒计时的 3D 怪屋里操控香肠小人，躲开柜台上虎视眈眈的粉色大怪物，撑住就赢。</p>
+              <div class="game-tags"><span>限时生存</span><span>3D 闯关</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 微信</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="match" data-cat-name="消除合成"
+            data-name="糖果撞色闯关" data-icon="assets/games/candycolor-icon.webp" data-shot="assets/games/candycolor.webp"
+            data-platform="微信 · 抖音" data-tags="同色消除|步数限制" data-desc="在四色糖果方块阵里把同色凑到一起消掉，15 步内凑够蓝色 8 块、绿色 10 块的目标。"
+            tabindex="0" role="button" aria-label="查看《糖果撞色闯关》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/candycolor.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/candycolor.webp" alt="《糖果撞色闯关》游戏截图" loading="lazy" style="object-position:50% 40%" />
+              <span class="game-cat">消除合成</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/candycolor-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>糖果撞色闯关</h3>
+              <p class="game-desc">在四色糖果方块阵里把同色凑到一起消掉，15 步内凑够蓝色 8 块、绿色 10 块的目标。</p>
+              <div class="game-tags"><span>同色消除</span><span>步数限制</span></div>
+              <div class="game-meta"><span class="plat">微信 · 抖音</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="岛屿迷径" data-icon="assets/games/islandmaze-icon.webp" data-shot="assets/games/islandmaze.webp"
+            data-platform="微信 · 小米" data-tags="等距解谜|修路搭桥" data-desc="拖动等距小岛上的地块改变地形，把断开的道路接起来，一路通到插着红旗的终点。"
+            tabindex="0" role="button" aria-label="查看《岛屿迷径》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/islandmaze.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/islandmaze.webp" alt="《岛屿迷径》游戏截图" loading="lazy" style="object-position:50% 42%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/islandmaze-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>岛屿迷径</h3>
+              <p class="game-desc">拖动等距小岛上的地块改变地形，把断开的道路接起来，一路通到插着红旗的终点。</p>
+              <div class="game-tags"><span>等距解谜</span><span>修路搭桥</span></div>
+              <div class="game-meta"><span class="plat">微信 · 小米</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="action" data-cat-name="动作闯关"
+            data-name="球球碎碎乐" data-icon="assets/games/ballsmash-icon.webp" data-shot="assets/games/ballsmash.webp"
+            data-platform="微信 · 抖音" data-tags="弹球撞击|数字砖块" data-desc="弹出小球在暗色场地里来回弹射，把围成一圈的数字砖块逐个撞碎，数字就是还要撞的次数。"
+            tabindex="0" role="button" aria-label="查看《球球碎碎乐》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/ballsmash.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/ballsmash.webp" alt="《球球碎碎乐》游戏截图" loading="lazy" style="object-position:50% 33%" />
+              <span class="game-cat">动作闯关</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/ballsmash-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>球球碎碎乐</h3>
+              <p class="game-desc">弹出小球在暗色场地里来回弹射，把围成一圈的数字砖块逐个撞碎，数字就是还要撞的次数。</p>
+              <div class="game-tags"><span>弹球撞击</span><span>数字砖块</span></div>
+              <div class="game-meta"><span class="plat">微信 · 抖音</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="水倒渠成" data-icon="assets/games/waterflow-icon.webp" data-shot="assets/games/waterflow.webp"
+            data-platform="微信 · 支付宝" data-tags="倒水排序|颜色分类" data-desc="点选一只瓶子倒出最上层的颜色，只有同色才能倒在一起，把每瓶都倒成单色即过关。"
+            tabindex="0" role="button" aria-label="查看《水倒渠成》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/waterflow.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/waterflow.webp" alt="《水倒渠成》游戏截图" loading="lazy" style="object-position:50% 35%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/waterflow-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>水倒渠成</h3>
+              <p class="game-desc">点选一只瓶子倒出最上层的颜色，只有同色才能倒在一起，把每瓶都倒成单色即过关。</p>
+              <div class="game-tags"><span>倒水排序</span><span>颜色分类</span></div>
+              <div class="game-meta"><span class="plat">微信 · 支付宝</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="match" data-cat-name="消除合成"
+            data-name="欢乐梗闯关" data-icon="assets/games/memelevel-icon.webp" data-shot="assets/games/memelevel.webp"
+            data-platform="抖音 · 微信" data-tags="六角堆叠|同色消除" data-desc="把六边形色块拖进空位叠起来，同色同图案叠满一摞就整摞消除，层数越多越考规划。"
+            tabindex="0" role="button" aria-label="查看《欢乐梗闯关》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/memelevel.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/memelevel.webp" alt="《欢乐梗闯关》游戏截图" loading="lazy" style="object-position:50% 36%" />
+              <span class="game-cat">消除合成</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/memelevel-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>欢乐梗闯关</h3>
+              <p class="game-desc">把六边形色块拖进空位叠起来，同色同图案叠满一摞就整摞消除，层数越多越考规划。</p>
+              <div class="game-tags"><span>六角堆叠</span><span>同色消除</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 微信</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="理货小能手" data-icon="assets/games/shelfmaster-icon.webp" data-shot="assets/games/shelfmaster.webp"
+            data-platform="抖音 · 快手" data-tags="货架整理|限时挑战" data-desc="把货架前散落的麦片盒、果泥杯和玩偶拖上对应层板，同款摆成一排，限时理货闯关。"
+            tabindex="0" role="button" aria-label="查看《理货小能手》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/shelfmaster.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/shelfmaster.webp" alt="《理货小能手》游戏截图" loading="lazy" style="object-position:50% 47%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/shelfmaster-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>理货小能手</h3>
+              <p class="game-desc">把货架前散落的麦片盒、果泥杯和玩偶拖上对应层板，同款摆成一排，限时理货闯关。</p>
+              <div class="game-tags"><span>货架整理</span><span>限时挑战</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 快手</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="action" data-cat-name="动作闯关"
+            data-name="绳索攀岩" data-icon="assets/games/ropeclimb-icon.webp" data-shot="assets/games/ropeclimb.webp"
+            data-platform="抖音 · 小米" data-tags="勾绳攀爬|摆荡借力" data-desc="把勾绳抛向白色岩点，借摆荡的力道一级级往上攀，看准下一个落点，一路爬到崖顶。"
+            tabindex="0" role="button" aria-label="查看《绳索攀岩》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/ropeclimb.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/ropeclimb.webp" alt="《绳索攀岩》游戏截图" loading="lazy" style="object-position:50% 40%" />
+              <span class="game-cat">动作闯关</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/ropeclimb-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>绳索攀岩</h3>
+              <p class="game-desc">把勾绳抛向白色岩点，借摆荡的力道一级级往上攀，看准下一个落点，一路爬到崖顶。</p>
+              <div class="game-tags"><span>勾绳攀爬</span><span>摆荡借力</span></div>
+              <div class="game-meta"><span class="plat">抖音 · 小米</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="头脑来对战" data-icon="assets/games/brainbattle-icon.webp" data-shot="assets/games/brainbattle.webp"
+            data-platform="快手 · 抖音" data-tags="配对消除|限时比拼" data-desc="在满屏可爱图标里找出相同的一对，配对消掉，限时清空整块棋盘，越快眼力越占上风。"
+            tabindex="0" role="button" aria-label="查看《头脑来对战》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/brainbattle.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/brainbattle.webp" alt="《头脑来对战》游戏截图" loading="lazy" style="object-position:50% 40%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/brainbattle-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>头脑来对战</h3>
+              <p class="game-desc">在满屏可爱图标里找出相同的一对，配对消掉，限时清空整块棋盘，越快眼力越占上风。</p>
+              <div class="game-tags"><span>配对消除</span><span>限时比拼</span></div>
+              <div class="game-meta"><span class="plat">快手 · 抖音</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="action" data-cat-name="动作闯关"
+            data-name="碎块狂欢" data-icon="assets/games/blockparty-icon.webp" data-shot="assets/games/blockparty.webp"
+            data-platform="快手 · OPPO" data-tags="横版跳跃|收集金星" data-desc="操控小企鹅在积木草坡上左右跑动、点 A 起跳，收集散落的金星，别踩到地上的火堆。"
+            tabindex="0" role="button" aria-label="查看《碎块狂欢》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/blockparty.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/blockparty.webp" alt="《碎块狂欢》游戏截图" loading="lazy" style="object-position:42% 45%" />
+              <span class="game-cat">动作闯关</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/blockparty-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>碎块狂欢</h3>
+              <p class="game-desc">操控小企鹅在积木草坡上左右跑动、点 A 起跳，收集散落的金星，别踩到地上的火堆。</p>
+              <div class="game-tags"><span>横版跳跃</span><span>收集金星</span></div>
+              <div class="game-meta"><span class="plat">快手 · OPPO</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+
+          <article class="game-card reveal" data-cat="puzzle" data-cat-name="休闲益智"
+            data-name="清音方块" data-icon="assets/games/musicblock-icon.webp" data-shot="assets/games/musicblock.webp"
+            data-platform="微信 · TapTap" data-tags="音乐节奏|点击音块" data-desc="黑色音块落到判定线时点中它，跟着《小星星》的节拍一路弹下去，漏一个就得重来。"
+            tabindex="0" role="button" aria-label="查看《清音方块》详情">
+            <div class="game-cover">
+              <span class="cover-blur" style="background-image:url('assets/games/musicblock.webp')" aria-hidden="true"></span>
+              <img class="cover-img" src="assets/games/musicblock.webp" alt="《清音方块》游戏截图" loading="lazy" style="object-position:50% 30%" />
+              <span class="game-cat">休闲益智</span>
+            </div>
+            <div class="game-body">
+              <span class="game-icon"><img src="assets/games/musicblock-icon.webp" alt="" width="54" height="54" loading="lazy" /></span>
+              <h3>清音方块</h3>
+              <p class="game-desc">黑色音块落到判定线时点中它，跟着《小星星》的节拍一路弹下去，漏一个就得重来。</p>
+              <div class="game-tags"><span>音乐节奏</span><span>点击音块</span></div>
+              <div class="game-meta"><span class="plat">微信 · TapTap</span><span class="game-more">查看详情 →</span></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="games-empty" id="gamesEmpty">这个品类暂时没有在架产品，换个分类看看吧。</p>
+
+        <div class="games-cta reveal">
+          <div>
+            <h3>手上有产品，想一起发？</h3>
+            <p>测试、调优、买量、多端发行我们都能接，分成方案可以谈。</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html">提交合作意向</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="8" height="8" rx="2.2" fill="#fff" opacity=".95" />
+                <rect x="13" y="3" width="8" height="8" rx="2.2" fill="#fff" opacity=".5" />
+                <rect x="3" y="13" width="8" height="8" rx="2.2" fill="#fff" opacity=".5" />
+                <rect x="13" y="13" width="8" height="8" rx="4" fill="#3ff0c9" />
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span class="logo-cn">在亮科技</span>
+              <span class="logo-en">ZLKJ TECH</span>
+            </span>
+          </a>
+          <p>专注小游戏研发与发行。选品、市场、研发、运营、售后，一条链自己走完。</p>
+          <span class="footer-badge"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:block"></i>150+ 款产品 · 2000+ 合作客户</span>
+        </div>
+
+        <div class="footer-col">
+          <h5>关于</h5>
+          <a href="index.html">公司简介</a>
+          <a href="history.html">发展历程</a>
+          <a href="contact.html">联系方式</a>
+        </div>
+        <div class="footer-col">
+          <h5>产品</h5>
+          <a href="games.html">全部游戏</a>
+          <a href="games.html?cat=puzzle">休闲益智</a>
+          <a href="games.html?cat=action">动作闯关</a>
+        </div>
+        <div class="footer-col">
+          <h5>联系</h5>
+          <a class="footer-tel" href="tel:+8618697310371">+86 186-9731-0371</a>
+          <span>河南省郑州市二七区金水源街道<br />绿地滨湖国际城 3 区 1 号楼</span>
+          <span>周一至周五 9:30 – 18:30</span>
+          <a href="contact.html#wechat">客服微信 · 扫码添加</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> 在亮科技 ZLKJ TECH 版权所有</span>
+        <span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">豫 ICP 备 2023XXXXXX 号</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 产品详情弹层 -->
+  <div class="modal" id="gameModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+      <div class="modal-body">
+        <div class="modal-shot">
+          <span class="cover-blur" id="modalBlur" aria-hidden="true"></span>
+          <img id="modalShot" src="assets/games/marbleball.webp" alt="" width="1000" height="2222" />
+        </div>
+        <div class="modal-info">
+          <div class="modal-head">
+            <span class="modal-icon"><img id="modalIcon" src="assets/games/marbleball-icon.webp" alt="" width="56" height="56" /></span>
+            <div>
+              <h3 id="modalTitle">球球弹珠</h3>
+              <span class="modal-cat" id="modalCat">休闲益智</span>
+            </div>
+          </div>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-specs">
+            <div class="spec"><b>上线平台</b><span id="modalPlatform"></span></div>
+            <div class="spec"><b>单局时长</b><span id="modalDuration">1–3 分钟</span></div>
+            <div class="spec"><b>玩法标签</b><span id="modalTags"></span></div>
+            <div class="spec"><b>运营状态</b><span>正常运营中</span></div>
+          </div>
+          <div class="modal-actions">
+            <a class="btn btn-primary btn-sm" href="contact.html">聊聊联合发行</a>
+            <a class="btn btn-ghost btn-sm" href="index.html">返回首页</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 客服微信悬浮入口 -->
+  <div class="wx-widget" id="wxWidget">
+    <div class="wx-panel" id="wxPanel" role="dialog" aria-label="客服微信二维码" hidden>
+      <img src="assets/wechat-qr.png" alt="客服微信二维码" width="440" height="440" />
+      <strong>扫码添加客服微信</strong>
+      <span>小游戏研发 / 联运 / 定制，加微信直接聊</span>
+    </div>
+    <button class="wx-btn" id="wxToggle" type="button" aria-expanded="false" aria-controls="wxPanel">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4.5 5.5h13a1.5 1.5 0 011.5 1.5v6a1.5 1.5 0 01-1.5 1.5H9.5L5 18v-3.5h-.5A1.5 1.5 0 013 13V7a1.5 1.5 0 011.5-1.5z" />
+        <circle cx="8.5" cy="10" r="1" fill="currentColor" stroke="none" />
+        <circle cx="13" cy="10" r="1" fill="currentColor" stroke="none" />
+      </svg>
+      <span>微信咨询</span>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/games.js"></script>
+</body>
+</html>
